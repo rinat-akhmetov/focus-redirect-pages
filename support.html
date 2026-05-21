@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focus Redirect Support</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          "SF Pro Text",
+          "SF Pro Display",
+          "Segoe UI",
+          sans-serif;
+      }
+
+      body {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 40px 20px 72px;
+        line-height: 1.6;
+        color: #1f2937;
+        background: #f5f7fb;
+      }
+
+      main {
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid rgba(120, 140, 170, 0.18);
+        border-radius: 24px;
+        padding: 32px;
+        box-shadow: 0 24px 60px rgba(31, 41, 55, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 1.25rem;
+      }
+
+      .meta {
+        color: #5b6578;
+      }
+
+      code {
+        font-family:
+          ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          monospace;
+        font-size: 0.92em;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #edf2ff;
+          background: #0f131a;
+        }
+
+        main {
+          background: rgba(26, 31, 41, 0.82);
+          border-color: rgba(255, 255, 255, 0.1);
+          box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+        }
+
+        .meta {
+          color: #b8c3da;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Focus Redirect Support</h1>
+      <p class="meta">Support page for the Chrome and Safari releases of Focus Redirect.</p>
+
+      <p>
+        Focus Redirect blocks the exact host you choose, redirects that visit to a focus page, and shows
+        a simple comparison of how many times you tried to come back today versus yesterday.
+      </p>
+
+      <h2>How to block a site</h2>
+      <ol>
+        <li>Open the website you want to block.</li>
+        <li>Click the Focus Redirect toolbar button.</li>
+        <li>Select <strong>Block this site</strong>.</li>
+      </ol>
+
+      <h2>How matching works</h2>
+      <ul>
+        <li><code>example.com</code> and <code>www.example.com</code> are treated as the same blocked site.</li>
+        <li>Other subdomains remain available unless you block them separately.</li>
+      </ul>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If the popup looks stale after an update, reload the extension in Chrome or run the Safari app again from Xcode.</li>
+        <li>If a site does not block, confirm the extension still has permission to access websites.</li>
+        <li>If your counter looks wrong, retry the flow on a fresh tab and confirm the blocked page shows the correct host name.</li>
+      </ul>
+
+      <h2>Permissions and privacy</h2>
+      <p>
+        Focus Redirect needs site access, tab access, navigation events, redirect rules, and storage in
+        order to block sites and show your local attempt counts. Read the full privacy policy here:
+        <a href="./privacy-policy.html">Focus Redirect Privacy Policy</a>.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        File support requests or bug reports at
+        <a href="https://github.com/rinat-akhmetov/focus-redirect-pages/issues">github.com/rinat-akhmetov/focus-redirect-pages/issues</a>.
+      </p>
+    </main>
+  </body>
+</html>

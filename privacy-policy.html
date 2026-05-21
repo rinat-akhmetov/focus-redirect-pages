@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focus Redirect Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          "SF Pro Text",
+          "SF Pro Display",
+          "Segoe UI",
+          sans-serif;
+      }
+
+      body {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 40px 20px 72px;
+        line-height: 1.6;
+        color: #1f2937;
+        background: #f5f7fb;
+      }
+
+      main {
+        background: rgba(255, 255, 255, 0.9);
+        border: 1px solid rgba(120, 140, 170, 0.18);
+        border-radius: 24px;
+        padding: 32px;
+        box-shadow: 0 24px 60px rgba(31, 41, 55, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 1.25rem;
+      }
+
+      p,
+      li {
+        font-size: 1rem;
+      }
+
+      .meta {
+        color: #5b6578;
+      }
+
+      code {
+        font-family:
+          ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          monospace;
+        font-size: 0.92em;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #edf2ff;
+          background: #0f131a;
+        }
+
+        main {
+          background: rgba(26, 31, 41, 0.82);
+          border-color: rgba(255, 255, 255, 0.1);
+          box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+        }
+
+        .meta {
+          color: #b8c3da;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Focus Redirect Privacy Policy</h1>
+      <p class="meta">Effective date: April 13, 2026</p>
+
+      <p>
+        Focus Redirect is a browser extension and Safari companion app that blocks websites you choose,
+        redirects those visits to a focus page, and shows your goals plus a simple daily attempt count.
+        Focus Redirect does not run a backend service, does not require an account, and does not sell or
+        share personal data.
+      </p>
+
+      <h2>What Focus Redirect accesses</h2>
+      <ul>
+        <li>Active tab and website URL information, so the extension can tell which host you are on and whether it is blocked.</li>
+        <li>Navigation events, so the extension can redirect blocked visits and keep a local attempt count.</li>
+        <li>Your blocked-host list and your goals, so the product can remember your settings across sessions.</li>
+      </ul>
+
+      <h2>How that information is used</h2>
+      <ul>
+        <li>To block the exact host you selected, plus its <code>www.</code> variant.</li>
+        <li>To redirect blocked visits to Focus Redirect's blocked page.</li>
+        <li>To show how many times you attempted to open a blocked host today versus yesterday.</li>
+        <li>To display the goals you entered on the blocked page and settings screen.</li>
+      </ul>
+
+      <h2>What is stored</h2>
+      <ul>
+        <li><strong>chrome.storage.sync / browser sync storage:</strong> blocked hosts and your goals.</li>
+        <li><strong>chrome.storage.local / browser local storage:</strong> local daily attempt counts and Safari fallback state needed for the blocker to work.</li>
+        <li><strong>chrome.storage.session / browser session storage:</strong> temporary per-tab context used while redirecting to the blocked page.</li>
+        <li><strong>Safari container app / extension storage:</strong> the Safari build uses the same on-device model through Safari Web Extension storage APIs.</li>
+      </ul>
+
+      <h2>What is not collected</h2>
+      <ul>
+        <li>No account information is required.</li>
+        <li>No browsing data is sent to a remote server.</li>
+        <li>No analytics, advertising, or tracking SDKs are included in v1.</li>
+        <li>No payment, health, contacts, location, or sensitive personal data is requested.</li>
+      </ul>
+
+      <h2>Data sharing and sale</h2>
+      <p>
+        Focus Redirect does not sell personal information, does not share personal information with data
+        brokers, and does not use your browsing activity for advertising.
+      </p>
+
+      <h2>Chrome Web Store Limited Use disclosure</h2>
+      <p>
+        Focus Redirect uses extension permissions and locally stored browsing-related data only to provide
+        its single purpose: blocking user-selected hosts, redirecting blocked visits, and showing local
+        attempt counts and goals. Focus Redirect does not transfer this data to third parties, does not use
+        it for advertising, and does not allow humans to read user data.
+      </p>
+
+      <h2>Permissions explanation</h2>
+      <ul>
+        <li><code>host_permissions</code> and site access are required so the extension can block sites you choose.</li>
+        <li><code>tabs</code> is required to determine the active host from the popup.</li>
+        <li><code>webNavigation</code> is required to detect blocked top-level navigations.</li>
+        <li><code>declarativeNetRequest</code> is required to redirect blocked pages to the Focus Redirect page.</li>
+        <li><code>storage</code> is required to remember your blocked hosts, goals, and local attempt counts.</li>
+      </ul>
+
+      <h2>Retention</h2>
+      <p>
+        Attempt counters are kept locally in short rolling history so the product can compare today and
+        yesterday. Older local buckets are pruned automatically by the extension logic.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If the product adds analytics, accounts, remote sync, or any server-side processing in a future
+        version, this policy will be updated before that new behavior ships.
+      </p>
+
+      <h2>Support</h2>
+      <p>
+        For support or privacy questions, use the repository issue tracker:
+        <a href="https://github.com/rinat-akhmetov/focus-redirect/issues">github.com/rinat-akhmetov/focus-redirect/issues</a>
+      </p>
+    </main>
+  </body>
+</html>
